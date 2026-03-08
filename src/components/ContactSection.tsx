@@ -5,8 +5,8 @@ import SectionHeading from "./SectionHeading";
 const contacts = [
   { icon: Mail, label: "Email", value: "dhruvchauhanaa@gmail.com", href: "mailto:dhruvchauhanaa@gmail.com" },
   { icon: Phone, label: "Phone", value: "+91-8320186494", href: "tel:+918320186494" },
-  { icon: Linkedin, label: "LinkedIn", value: "dhruv-chauhan", href: "https://linkedin.com/in/dhruv-chauhan", external: true },
-  { icon: Github, label: "GitHub", value: "dhruv-chauhan-arch", href: "https://github.com/dhruv-chauhan-arch", external: true },
+  { icon: Linkedin, label: "LinkedIn", value: "My LinkedIn", href: "https://www.linkedin.com/in/dhruvchauhan128", external: true },
+  { icon: Github, label: "GitHub", value: "My Github", href: "https://github.com/dhruv-chauhan-arch", external: true },
 ];
 
 const ContactSection = () => {

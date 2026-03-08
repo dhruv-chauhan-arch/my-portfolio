@@ -11,13 +11,12 @@ const Footer = () => {
           whileInView={{ opacity: 1 }}
           viewport={{ once: true }}
         >
-          © {new Date().getFullYear()} Dhruv Chauhan · Built with{" "}
-          <Heart size={10} className="text-primary fill-primary" /> React & TailwindCSS
+          © {new Date().getFullYear()}
         </motion.p>
         <div className="flex items-center gap-3">
           {[
             { icon: Github, href: "https://github.com/dhruv-chauhan-arch" },
-            { icon: Linkedin, href: "https://linkedin.com/in/dhruv-chauhan" },
+            { icon: Linkedin, href: "https://www.linkedin.com/in/dhruvchauhan128" },
             { icon: Mail, href: "mailto:dhruvchauhanaa@gmail.com" },
           ].map((social) => (
             <motion.a

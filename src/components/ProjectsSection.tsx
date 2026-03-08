@@ -23,7 +23,6 @@ const projects = [
   },
   {
     title: "Storycraft – AI-Powered Agile PM Tool",
-    link: "https://github.com/dhruv-chauhan-arch",
     github: "https://github.com/dhruv-chauhan-arch",
     description:
       "Used Prompt Engineering with OpenAI GPT-4 API to automate user story generation, acceptance criteria, and edge cases — reducing story creation time by 40% with JIRA API sync.",
@@ -75,14 +74,14 @@ const ProjectsSection = () => {
                         </motion.div>
                       </div>
                       <div className="flex items-center gap-3">
-                        <a
+                        {project.link && (<a
                           href={project.link}
                           target="_blank"
                           rel="noopener noreferrer"
                           className="text-primary text-xs font-mono flex items-center gap-1 hover:underline"
                         >
                           <ExternalLink size={11} /> Live
-                        </a>
+                        </a>)}
                         {project.github && (
                           <a
                             href={project.github}

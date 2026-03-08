@@ -1,6 +1,6 @@
 import { motion } from "framer-motion";
 import { ArrowDown, Github, Linkedin, Mail, Download, Sparkles } from "lucide-react";
-import profileImg from "@/assets/profile.jpg";
+import profileImg from "@/assets/dhruv-portfolio.png";
 import TypewriterText from "./TypewriterText";
 import AnimatedCounter from "./AnimatedCounter";
 
@@ -75,7 +75,7 @@ const HeroSection = () => {
             </span>
           </h1>
 
-          <div className="h-8 md:h-10 mb-6">
+          <div className="h-8 md:h-10 mb-6 mt-4">
             <TypewriterText
               words={roles}
               className="text-lg md:text-xl text-muted-foreground font-mono"
@@ -99,7 +99,7 @@ const HeroSection = () => {
             transition={{ delay: 0.8 }}
           >
             {[
-              { icon: Linkedin, href: "https://linkedin.com/in/dhruv-chauhan", label: "LinkedIn" },
+              { icon: Linkedin, href: "https://www.linkedin.com/in/dhruvchauhan128", label: "LinkedIn" },
               { icon: Github, href: "https://github.com/dhruv-chauhan-arch", label: "GitHub" },
               { icon: Mail, href: "mailto:dhruvchauhanaa@gmail.com", label: "Email" },
             ].map((social) => (
